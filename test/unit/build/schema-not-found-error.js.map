@@ -1,0 +1,1 @@
+{"version":3,"file":"schema-not-found-error.js","sourceRoot":"","sources":["../src/schema-not-found-error.ts"],"names":[],"mappings":";AAAA,MAAM,cAAe,SAAQ,KAAK;IAChC,YAAY,GAAW;QACrB,KAAK,EAAE,CAAC;QACR,MAAM,KAAK,GAAG,IAAI,KAAK,CAAC,oBAAoB,GAAG,GAAG,CAAC,CAAC;QACpD,KAAK,CAAC,IAAI,GAAG,gBAAgB,CAAC;QAC9B,OAAO,KAAK,CAAC;IACf,CAAC;CACF;AAED,iBAAS,cAAc,CAAC"}

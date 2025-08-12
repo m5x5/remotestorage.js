@@ -1,8 +1,6 @@
 declare class UnauthorizedError extends Error {
     code: string;
-    constructor(message?: string, options?: {
-        code?: string;
-    });
+    constructor(message?: string, code?: string);
 }
-export = UnauthorizedError;
+export default UnauthorizedError;
 //# sourceMappingURL=unauthorized-error.d.ts.map

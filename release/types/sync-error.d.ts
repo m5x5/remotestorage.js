@@ -1,6 +1,6 @@
 declare class SyncError extends Error {
-    originalError: Error;
-    constructor(originalError: string | Error);
+    originalMessage: string;
+    constructor(originalMessage: string);
 }
-export = SyncError;
+export default SyncError;
 //# sourceMappingURL=sync-error.d.ts.map

@@ -23,8 +23,16 @@ process.nextTick(function() {
 });
 
 function val(name) {
+  // Avoid eval by mapping known variable names to closures
+  const getters = {
+    rememberedETag: () => rememberedETag,
+    rememberedOtherETag: () => rememberedOtherETag
+  };
   return function() {
-    return eval(name);
+    if (getters[name]) {
+      return getters[name]();
+    }
+    throw new Error('Unsupported dynamic reference: ' + name);
   };
 }
 

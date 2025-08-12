@@ -6,6 +6,6 @@
  * (You can also enable logging during remoteStorage object creation. See:
  * {@link RemoteStorage}).
  */
-declare function log(...args: any[]): void;
-export = log;
+declare function log(message: string): void;
+export default log;
 //# sourceMappingURL=log.d.ts.map

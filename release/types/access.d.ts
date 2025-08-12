@@ -1,11 +1,9 @@
-export type AccessMode = 'r' | 'rw';
+export type AccessMode = string;
 export type AccessScope = string;
-interface ScopeEntry {
+declare class ScopeEntry {
     name: string;
     mode: AccessMode;
-}
-interface ScopeModeMap {
-    [key: string]: AccessMode;
+    constructor(name: string, mode: AccessMode);
 }
 /**
  * @class
@@ -14,10 +12,9 @@ interface ScopeModeMap {
  * remote. It gets initialized as `remoteStorage.access`.
  */
 export declare class Access {
-    scopeModeMap: ScopeModeMap;
-    rootPaths: string[];
+    scopeModeMap: Map<string, AccessMode>;
+    rootPaths: Array<string>;
     storageType: string;
-    static _rs_init(): void;
     constructor();
     /**
      * Holds an array of claimed scopes:
@@ -107,6 +104,7 @@ export declare class Access {
      * @internal
      */
     setStorageType(type: string): void;
+    static _rs_init(): void;
 }
 export default Access;
 //# sourceMappingURL=access.d.ts.map

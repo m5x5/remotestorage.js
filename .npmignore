@@ -13,7 +13,7 @@ tags
 .browserslistrc
 .codeclimate.yml
 esformatter-config.json
-.eslintrc.js
+eslint.config.js
 /.github
 .jshintrc
 .readthedocs.yml

@@ -1,13 +1,7 @@
-/**
- */
-export type EventHandler = (event?: unknown) => void;
+export type EventHandler = () => void;
 export declare class EventHandling {
-    /**
-     * @internal
-     */
-    _handlers: {
-        [key: string]: EventHandler[];
-    };
+    private _handlers;
+    constructor();
     /**
      * Register event names
      *
@@ -43,7 +37,7 @@ export declare class EventHandling {
     /**
      * @internal
      */
-    _emit(eventName: string, ...args: unknown[]): void;
+    _emit(eventName: string): void;
     /**
      * @internal
      */
@@ -51,7 +45,7 @@ export declare class EventHandling {
     /**
      * @internal
      */
-    _delegateEvent(eventName: string, target: any): void;
+    _delegateEvent(eventName: string, target: EventHandling): void;
     /**
      * @internal
      */
